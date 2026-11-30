@@ -1,0 +1,28 @@
+appId: com.ahmedhegazy.loyaltydemo
+---
+- launchApp:
+    clearState: true
+- tapOn: "رقم الموبايل"
+- inputText: "0912345678"
+- pressKey: back
+- tapOn: "إرسال كود التحقق"
+- tapOn: "كود التحقق (SMS)"
+- inputText: "1234"
+- pressKey: back
+- tapOn: "تسجيل الدخول"
+- extendedWaitUntil:
+    visible: "رصيد نقاطك"
+    timeout: 10000
+- tapOn: ".*امسح الإيصال.*"
+- waitForAnimationToEnd
+- tapOn:
+    text: ".*(Photo|Image|صورة).*"
+    index: 0
+- runFlow:
+    when:
+      visible: "Done"
+    commands:
+      - tapOn: "Done"
+- extendedWaitUntil:
+    visible: "تم بنجاح"
+    timeout: 15000

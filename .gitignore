@@ -1,0 +1,17 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.hotswan/
+demo/video/
+demo/segments/*.mp4
+demo/segments/*.aiff
+demo/segments/*.png
+demo/segments/*.log
+demo/segments/*.txt
+!demo/segments/n*.txt
+*.apk
+*.jks
+.DS_Store

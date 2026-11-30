@@ -1,0 +1,4 @@
+appId: com.ahmedhegazy.loyaltydemo
+---
+- tapOn: "رجوع"
+- waitForAnimationToEnd

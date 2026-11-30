@@ -1,0 +1,6 @@
+appId: com.ahmedhegazy.loyaltydemo
+---
+- scrollUntilVisible:
+    element: "WL-10-0001"
+    direction: DOWN
+- waitForAnimationToEnd
